@@ -77,10 +77,6 @@ This will initialize the plugin (loading bundle files and parsing them) and show
 
 See a small [demonstration](http://codingwithcoffee.com/files/trunk/index.html). 
 
-# <a name="Downloads"></a>Downloads[](#Downloads)
-
-*   [Downloads page](http://code.google.com/p/jquery-i18n-properties/downloads/list)*   Read [Change Log](http://code.google.com/p/jquery-i18n-properties/wiki/ChangeLog) first
-
 # <a name="Known_issues"></a>Known issues[](#Known_issues)
 
 *   Cross-site requests not allowed (see [Same Origin policy](http://en.wikipedia.org/wiki/Same_origin_policy))*   Local file requests (file://) may fail in some browsers ([Chrome Issue 40787](http://code.google.com/p/chromium/issues/detail?id=40787))*   Having HTML elements with IDs equal to key values in .properties files will fail on some browsers (IE, Chrome) when values are not accessed through jQuery.i18n.prop() method.
