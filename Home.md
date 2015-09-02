@@ -29,9 +29,10 @@ msg_hello = Bom dia</pre>
 msg_hello = Olá</pre>
 
 **languages.json** 
-{
+<pre class="prettyprint">{
 "languages": ["", "pt", "pt_PT"]
-}
+}</pre>
+
 Now, suppose these files are located on the ‘bundle/‘ folder. One can invoke the plugin like below: 
 <pre class="prettyprint">// This will initialize the plugin 
 // and show two dialog boxes: one with the text &quot;Olá World&quot;
